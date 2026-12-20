@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>#VAULT — Encrypted Personal Vault for Android</title>
+  <meta name="description" content="#VAULT is an encrypted personal file vault for Android with optional end-to-end encrypted backup to your own hidden Google Drive app folder.">
+  <!-- Google Search Console verification tag (if requested later, paste it right below this line) -->
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1115;
+      --card: #171a21;
+      --border: #272c36;
+      --text: #f2f4f8;
+      --muted: #9aa3b2;
+      --accent: #66abff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      text-align: center;
+      padding: 24px 0 36px;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      margin: 0 0 10px;
+    }
+    .tagline {
+      margin: 0 auto;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 20px;
+    }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+    }
+    .section p, .section li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .section ul {
+      padding-left: 20px;
+      margin: 10px 0 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 class="logo">#VAULT</h1>
+      <p class="tagline">
+        A private, client-side encrypted vault for Android to protect your personal photos, videos, documents, and files — locally on your phone or backed up to your own Google Drive.
+      </p>
+      <div class="links">
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+        <a class="btn" href="./terms.html">Terms of Service</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Local Client-Side Encryption</h2>
+        <p>Every file is encrypted directly on your Android device using keys derived from your own password before it is stored or synced. No third-party server ever sees your password or files.</p>
+      </div>
+      <div class="card">
+        <h2>Offline &amp; Google Drive Spaces</h2>
+        <p>Create offline-only vaults stored solely on your phone, or connect your Google account to keep an encrypted backup in your own private Google Drive app folder.</p>
+      </div>
+      <div class="card">
+        <h2>In-Memory Media &amp; Document Viewer</h2>
+        <p>Browse photos, play audio/video, and read PDF or text files directly from memory without leaving unencrypted temporary files on your device storage.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2>How #VAULT Uses Google Drive</h2>
+      <p>
+        Connecting a Google account in #VAULT is completely optional. When you choose to sign in with Google, #VAULT requests access strictly to the hidden application data folder (<code>drive.appdata</code>) in your own Google Drive:
+      </p>
+      <ul>
+        <li><strong>Isolated App Folder Only:</strong> #VAULT can only read and write its own encrypted vault files inside Google Drive's hidden <code>appDataFolder</code>. It cannot view, modify, or delete any of your regular Google Drive files or folders.</li>
+        <li><strong>Encrypted Before Upload:</strong> All files and metadata are encrypted on your device before upload. Neither Google nor the developer can read the contents of your vault.</li>
+        <li><strong>Account Identification:</strong> Your Google account email and optional profile photo are used solely to display and link your vault space to the correct Google account inside the app.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Contact &amp; Support</h2>
+      <p>
+        If you have questions about #VAULT, privacy, or your data, please contact us at
+        <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 #VAULT &middot; <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a></p>
+    </footer>
+  </div>
+</body>
+</html>
